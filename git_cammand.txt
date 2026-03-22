@@ -1,0 +1,6 @@
+git status
+git in (initialize)
+git status 
+git add (add to stage)
+git commit -m (tracked)
+git restore (restore to file)
